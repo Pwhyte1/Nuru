@@ -12,6 +12,7 @@ header{
     position: sticky;
     top: 10px;
     height: 70px;
+    z-index: 1000;
 }
 .header-container{
     background-color: white;
