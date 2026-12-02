@@ -1,0 +1,295 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(255, 239, 220);
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    position: sticky;
+    top: 10px;
+    height: 70px;
+}
+.header-container{
+    background-color: white;
+    width: 100%;
+    border-radius: 20px;
+    max-width: 1200px;
+    margin: 10px auto;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    box-shadow: 0 8px 10px rgb(224, 220, 220);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+   
+}
+.logo img{
+    height: 40px;
+}
+.logo h1{
+     font-size: clamp(1.5rem, 5vw, 2.5rem);
+    font-weight: 700;
+}
+.nav-links{
+   display: flex;
+    align-items: center;
+    gap: 20px;
+}
+ul{ display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+}
+.btn{
+    padding: 10px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    border: none;
+}
+.main-container{
+    margin: 20px auto;
+    width: 100%;
+    max-width: 1200px;
+    padding: 10px 20px;
+}
+.hero{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.hero-img img{
+    width: 100%;
+    border-radius: 20px;
+}
+.hero-img .home{
+    position: absolute;
+}
+.hero-img{
+    position: relative;
+}
+.call-action{
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    bottom: 22px;
+    width: max-content;
+    display: flex;
+    gap: 10px;
+    backdrop-filter: blur(20px);
+    padding: 10px;
+    justify-content: space-between;
+    border-radius: 25px;
+}
+.call-action img{
+    width: 50px;
+    height: 50px;
+    padding: 5px;
+    background: orange;
+    border-radius: 50%;
+}
+.call-action img:nth-child(4){
+    background-color: red;
+}
+.call-action img:nth-child(3){
+    background-color: white;
+}
+.new{
+    background-color: white;
+    padding: 5px;
+    border-radius: 10px;
+    width: 220px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    font-weight: 600;
+}
+.orange{
+    background-color: orangered;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.hero-content h2{
+    font-size: clamp(1.9rem, 6vw, 4.9rem);
+    margin: 10px 0;
+}
+.hero-content h2 span{
+    color: orangered;
+}
+.discription{
+    color: gray;
+    font-size: 13px;
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+.buttons > button{
+    padding: 10px;
+    background-color: orangered;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.12);
+}
+.buttons >button:nth-child(2){
+    background-color: transparent;
+    border: 1px solid black;
+    color: black;
+}
+.way-to-share{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.share1{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+.share1 p{
+    font-weight: 600;
+}
+.share1 span{
+    color: gray;
+}
+.talk-face{
+    margin-top: 20px;
+    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.talk-face .box{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid rgb(240, 237, 237);
+    border-radius: 10px;
+}
+.talk-face .box img{
+    background-color: orange;
+    border-radius: 10px;
+    padding: 5px;
+}
+.boxs{
+    display: flex;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px; 
+    margin: 10px 0;
+    
+}
+.img-card img{
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   border-radius: 20px;
+}
+.boxs .box{
+ position: relative;   
+}
+.position{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    background-color: white;
+    top: 10px;
+    height: 50px;
+    width: 50px;
+    left: 10px;
+    padding: 10px;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(21, 21, 21, 0.12);
+}
+.img-card{
+    height: 300px
+}
+.way-to-use h3{
+    font-size: 1.6rem;
+
+}
+.way-to-use h3 span{
+    color: orangered;
+}
+.way-to-use{
+    margin-top: 20px;
+}
+.one-coversation {
+    padding: 10px;
+    background-color: black;
+    color: white;
+    gap: 10px;
+    
+  }
+.preview img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+.conversation{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+.flex{
+    margin-top: 20px;
+    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.flex .box{
+    border: 1px solid gray;
+    background-color: rgb(28, 28, 37);
+    border-radius: 10px;
+    padding: 10px;
+}
+.flex .box:nth-child(1){
+    background-color: white;
+    color: black;
+}
+.h2{
+    font-size: 2.3rem;
+}
+.nuru{
+    position: absolute;
+    backdrop-filter: blur(20px);
+    bottom:  20px;
+    left: 20px;
+    padding: 10px;
+    background-color: black;
+}
+.preview{
+    width: 100%;
+    height: 300px;
+}
+.card2{
+    position: relative;
+}
+.question1{
+    background-color: gray;
+    padding: 10px;
+    border-radius: 10px;
+}
+.answer2{
+    background-color: gray;
+    padding: 10px;
+    border-radius: 10px;
+}
